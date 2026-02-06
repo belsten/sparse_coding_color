@@ -1,0 +1,3 @@
+[submodule "sparsecoding"]
+	path = sparsecoding
+	url = https://github.com/rctn/sparsecoding

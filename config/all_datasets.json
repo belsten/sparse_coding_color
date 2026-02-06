@@ -1,0 +1,17 @@
+{
+    "db": 16,
+    "n_basis": 6,
+    "seed": 2,
+    "n_epoch": 1000,
+    "batch_size": 1000,
+    "n_updates": 7000,
+    "n_features": 3,
+    "initial_threshold": 0.2,
+    "dict_lr": 0.0005,
+    "thresh_lr": 0.01,
+    "coeff_lr": 0.08,
+    "n_iter": 1000,
+    "device": "cuda:1",
+    "datasets": "all"
+  }
+  
